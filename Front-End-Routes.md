@@ -17,6 +17,5 @@ Must be logged in
 ### Update Your Spots
 /spots/:id/edit
 
-### Manage Reviews
-Optional
+### Manage Reviews (Optional)
 /reviews/current
