@@ -2,8 +2,7 @@
 /
 
 ### Create New Spot
-Must be logged in
-/spots/new
+/spots/new (must be logged in)
 
 ### View Spot Using ID
 /spots/:id
