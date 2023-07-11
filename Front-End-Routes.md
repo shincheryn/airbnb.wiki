@@ -1,8 +1,5 @@
-### Home / Landing Page
+### Home / Landing Page / All Spots
 /
-
-### All Spots
-/spots
 
 ### Create New Spot
 Must be logged in
