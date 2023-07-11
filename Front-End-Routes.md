@@ -9,7 +9,7 @@ Must be logged in
 /spots/:id
 
 ### Manage Your Spots
-/spots/current
+/spots/manage
 
 ### Update Your Spots
 /spots/:id/edit
