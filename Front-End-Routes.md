@@ -11,7 +11,4 @@
 /spots/manage
 
 ### Update Your Spots
-/spots/:id/edit
-
-### Manage Reviews (Optional)
-/reviews/current
+/spots/:id/update
