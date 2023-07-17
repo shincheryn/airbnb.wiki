@@ -3,7 +3,7 @@
     
     {
       session: {
-         user: {}
+         user: {},
        },
       spots: {},
       mySpots: {},
