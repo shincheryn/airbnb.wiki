@@ -13,16 +13,14 @@
 ## Session User Slice of State (When Logged In)
     
     session: {
-         user: {
-         },
+         user: {},
     }
 
 ## Spots Slice of State
     
     spots: {
          'id': {
-            SpotImages: [ {} 
-            ],
+            SpotImages: [ {} ],
          Owner: {}
          },
     },
@@ -31,10 +29,8 @@
 
     reviews: {
       id: {
-         User: {
-         },
-         ReviewImages: [ {}
-         ],
+         User: {},
+         ReviewImages: [ {} ],
       },
     }
 
