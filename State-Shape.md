@@ -1,30 +1,48 @@
 # Slices of State
 ## Overall Shape
     
-    state: {
-      ui: {},
+    {
+      user: {},
       session: {},
       spots: {},
       reviews: {},
-      user: {},
     }
 
-## UI Slice of State
-    
-    ui: {
-         modal: <value>
-    }
-
-## Session Slice of State
+## Session Slice of State (When Logged In)
     
     session: {
-         user: {}
+         user: {
+           id:
+           email:
+           username:
+           firstName:
+           lastName:
+           createdAt:
+           updatedAt:
+
+
+         },
     }
 
 ## Spots Slice of State
     
     spots: {
-      all: {},
+      ':id': {
+           id:,
+           ownerId:
+           address:
+           city:
+           state:
+           country:
+           lat:
+           lng:
+           name:
+           description:
+           price:
+           createdAt:
+           updatedAt:
+           avgRatn:
+},
       current: {},
       user: {},
     }
