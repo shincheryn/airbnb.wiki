@@ -2,62 +2,47 @@
 ## Overall Shape
     
     {
-      user: {},
-      session: {},
+      session: {
+         user: {}
+       },
       spots: {},
+      mySpots: {},
       reviews: {},
     }
 
-## Session Slice of State (When Logged In)
+## Session User Slice of State (When Logged In)
     
     session: {
          user: {
-           id:
-           email:
-           username:
-           firstName:
-           lastName:
-           createdAt:
-           updatedAt:
-
-
          },
     }
 
 ## Spots Slice of State
     
     spots: {
-      ':id': {
-           id:,
-           ownerId:
-           address:
-           city:
-           state:
-           country:
-           lat:
-           lng:
-           name:
-           description:
-           price:
-           createdAt:
-           updatedAt:
-           avgRatn:
-},
-      current: {},
-      user: {},
-    }
+         'id': {
+            SpotImages: [ {} 
+            ],
+         Owner: {}
+         },
+    },
 
 ## Reviews
 
     reviews: {
-      rating: {},
-      reviewer first name: {},
-      reviewed month and year: {},
-      text: {},
+      id: {
+         User: {
+         },
+         ReviewImages: [ {}
+         ],
+      },
     }
 
-## User Slice of State
 
-    user: {}
+## My Spots Slice of State
+
+    mySpots: {
+      id: {},
+    }
 
  
