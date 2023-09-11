@@ -32,4 +32,4 @@
 `/playlists/new`
 
 ### Playlist Details
-`/playlist/:id`
+`/playlists/:id`
