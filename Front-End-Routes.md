@@ -1,14 +1,34 @@
-### Home / Landing Page / All Spots
+
+## Home / Landing Page / All Songs
 /
 
-### Create New Spot
-/spots/new (must be logged in)
+### The following routes are accessible once logged in:
+## Songs
+### My Songs
+`/songs/owned`
 
-### View Spot Using ID
-/spots/:id
+### Upload New Song
+`/songs/newsong`
 
-### Manage Your Spots
-/spots/manage
+### Update Existing Song
+`/songs/:id/edit`
 
-### Update Your Spots
-/spots/:id/update
+## Albums
+### My Albums
+`/albums/owned`
+
+### Create New Album
+`/albums`
+
+### Album Details
+`/albums/:id`
+
+## Playlists
+### My Playlists
+`/playlists/owned`
+
+### Create New Playlist
+`/playlists/new`
+
+### Playlist Details
+`/playlist/:id`
