@@ -1,5 +1,6 @@
 
-## Home / Landing Page / All Songs
+## Home / Landing Page
+### Includes All Songs, Log In and Sign In
 `/`
 
 ### The following routes are accessible once logged in:
